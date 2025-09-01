@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chilli Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .dark {
+            --bg-color: #121212;
+            --text-color: #ffffff;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --primary-color: #ef4444;
+            --secondary-color: #f87171;
+        }
+        html {
+            background-color: var(--bg-color, #f9fafb);
+            color: var(--text-color, #111827);
+        }
+        .card {
+            background-color: var(--card-bg, #ffffff);
+            border: 1px solid var(--border-color, #e5e7eb);
+        }
+        .btn-primary {
+            background-color: var(--primary-color, #ef4444);
+            color: white;
+        }
+        .btn-primary:hover {
+            background-color: var(--secondary-color, #f87171);
+        }
+        .btn-secondary {
+            background-color: var(--card-bg, #ffffff);
+            color: var(--text-color, #111827);
+            border: 1px solid var(--border-color, #e5e7eb);
+        }
+        .btn-secondary:hover {
+            background-color: var(--bg-color, #f9fafb);
+        }
+        .code-block::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0));
+            pointer-events: none;
+            border-radius: 0.5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 dark:bg-zinc-900 text-gray-900 dark:text-white transition-colors duration-300">
+<div id="app-container">
+<header class="bg-zinc-900">
+<div class="bg-black bg-opacity-60">
+<nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex items-center space-x-4">
+<h1 class="text-3xl font-bold text-white">Chilli Hub</h1>
+</div>
+<div class="flex items-center space-x-4">
+<div class="relative">
+<button class="flex items-center p-2 rounded-full text-white hover:bg-white/20" id="lang-toggle">
+<span class="material-icons">translate</span>
+</button>
+<div class="hidden absolute right-0 mt-2 w-40 bg-white dark:bg-zinc-800 rounded-md shadow-lg py-1 z-20" id="lang-menu">
+<a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-zinc-700" data-lang="en" href="#">English</a>
+<a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-zinc-700" data-lang="fr" href="#">Français</a>
+<a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-zinc-700" data-lang="vi" href="#">Tiếng Việt</a>
+<a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-zinc-700" data-lang="de" href="#">Deutsch</a>
+<a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-zinc-700" data-lang="pt" href="#">Português (Brasil)</a>
+</div>
+</div>
+</div>
+</nav>
+<div class="container mx-auto px-6 py-10 md:py-20 flex flex-col md:flex-row items-center">
+<div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+<h2 class="text-5xl font-extrabold text-white leading-tight" data-translate="hero-title">Unleash Your Power in Steal a Brainrot</h2>
+<p class="mt-4 text-xl text-gray-300" data-translate="hero-subtitle">The ultimate keyless script for maximum advantage. It's free, powerful, and ready to dominate.</p>
+<div class="mt-8">
+<a class="inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform transform hover:scale-105" data-translate="hero-button" href="https://discord.gg/chillihub" target="_blank">Learn More</a>
+</div>
+</div>
+<div class="md:w-1/2 flex justify-center items-center">
+<div class="relative w-full max-w-md h-80">
+<div class="absolute inset-0 bg-red-500 rounded-full blur-2xl opacity-30"></div>
+<span class="material-icons absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-9xl text-white opacity-80" style="font-size: 12rem;">whatshot</span>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="container mx-auto px-6 py-16">
+<section id="features">
+<h3 class="text-4xl font-bold text-center mb-12" data-translate="features-title">Core Features</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white dark:bg-zinc-800 rounded-lg shadow-lg p-8 text-center border border-gray-200 dark:border-zinc-700 hover:shadow-xl transition-shadow">
+<span class="material-icons text-5xl text-red-500 mb-4">bolt</span>
+<h4 class="text-2xl font-bold mb-2" data-translate="feature1-title">Instant Steal</h4>
+<p class="text-gray-600 dark:text-gray-300" data-translate="feature1-desc">Instantly steal brainrots without any delay. Gain the upper hand on your opponents with lightning-fast actions.</p>
+</div>
+<div class="bg-white dark:bg-zinc-800 rounded-lg shadow-lg p-8 text-center border border-gray-200 dark:border-zinc-700 hover:shadow-xl transition-shadow">
+<span class="material-icons text-5xl text-red-500 mb-4">ads_click</span>
+<h4 class="text-2xl font-bold mb-2" data-translate="feature2-title">Advanced Aimbot</h4>
+<p class="text-gray-600 dark:text-gray-300" data-translate="feature2-desc">Precision aimbot to never miss your target. Customizable settings for a personalized experience.</p>
+</div>
+<div class="bg-white dark:bg-zinc-800 rounded-lg shadow-lg p-8 text-center border border-gray-200 dark:border-zinc-700 hover:shadow-xl transition-shadow">
+<span class="material-icons text-5xl text-red-500 mb-4">visibility</span>
+<h4 class="text-2xl font-bold mb-2" data-translate="feature3-title">Highest Value ESP</h4>
+<p class="text-gray-600 dark:text-gray-300" data-translate="feature3-desc">Easily spot the most valuable brainrots and players on the map with our enhanced ESP.</p>
+</div>
+<div class="bg-white dark:bg-zinc-800 rounded-lg shadow-lg p-8 text-center border border-gray-200 dark:border-zinc-700 hover:shadow-xl transition-shadow">
+<span class="material-icons text-5xl text-red-500 mb-4">pets</span>
+<h4 class="text-2xl font-bold mb-2" data-translate="feature4-title">Pet Finder</h4>
+<p class="text-gray-600 dark:text-gray-300" data-translate="feature4-desc">Never lose track of your pets again. Our Pet Finder will always show you their location.</p>
+</div>
+<div class="bg-white dark:bg-zinc-800 rounded-lg shadow-lg p-8 text-center border border-gray-200 dark:border-zinc-700 hover:shadow-xl transition-shadow">
+<span class="material-icons text-5xl text-red-500 mb-4">no_encryption</span>
+<h4 class="text-2xl font-bold mb-2" data-translate="feature5-title">Keyless Access</h4>
+<p class="text-gray-600 dark:text-gray-300" data-translate="feature5-desc">No more annoying key systems. Enjoy instant access to all the free features of Chilli Hub.</p>
+</div>
+<div class="bg-white dark:bg-zinc-800 rounded-lg shadow-lg p-8 text-center border border-gray-200 dark:border-zinc-700 hover:shadow-xl transition-shadow">
+<span class="material-icons text-5xl text-red-500 mb-4">notifications_active</span>
+<h4 class="text-2xl font-bold mb-2" data-translate="feature6-title">Free Notifiers</h4>
+<p class="text-gray-600 dark:text-gray-300" data-translate="feature6-desc">Get notifications for brainrots generating under 1M/s for free in our Discord server.</p>
+</div>
+</div>
+</section>
+<section class="mt-20" id="premium">
+<div class="bg-white dark:bg-zinc-800 rounded-xl shadow-2xl p-10 border-2 border-red-500 flex flex-col md:flex-row items-center gap-8">
+<div class="md:w-1/2">
+<h3 class="text-4xl font-extrabold mb-4"><span class="text-red-500" data-translate="premium-title">Premium:</span> Brainrot Notifier</h3>
+<p class="text-gray-600 dark:text-gray-300 mb-6 text-lg" data-translate="premium-desc">Gain an exclusive edge. Get instant notifications to join servers with brainrots generating over 1 million per second. Secure the biggest gains before anyone else.</p>
+<div class="text-5xl font-bold mb-6">10€</div>
+<a class="inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-10 rounded-full text-xl transition-transform transform hover:scale-105" data-translate="premium-button" href="https://discord.gg/chillihub" target="_blank">Get Premium</a>
+</div>
+<div class="md:w-1/2 flex justify-center">
+<span class="material-icons text-9xl text-red-500 opacity-80" style="font-size: 10rem;">monetization_on</span>
+</div>
+</div>
+</section>
+<section class="text-center mt-20" id="cta">
+<h3 class="text-4xl font-bold mb-4" data-translate="cta-title">Ready to Spice Things Up?</h3>
+<p class="text-xl text-gray-600 dark:text-gray-300 mb-8" data-translate="cta-desc">Join our community on Discord for support, updates, and free brainrot notifiers!</p>
+<a class="inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform transform hover:scale-105" data-translate="cta-button" href="https://discord.gg/chillihub" target="_blank">Join our Discord</a>
+</section>
+</main>
+<footer class="bg-zinc-800 text-gray-300 mt-16">
+<div class="container mx-auto px-6 py-6 text-center">
+<p>© 2025 Chilli Hub. All rights reserved.</p>
+</div>
+</footer>
+</div>
+<script>
+        const langToggle = document.getElementById('lang-toggle');
+        const langMenu = document.getElementById('lang-menu');
+        const html = document.documentElement;
+        // Language Toggler
+        langToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            langMenu.classList.toggle('hidden');
+        });
+        document.addEventListener('click', () => {
+            if (!langMenu.classList.contains('hidden')) {
+                langMenu.classList.add('hidden');
+            }
+        });
+        const translations = {
+            en: {
+                'hero-title': 'Unleash Your Power in Steal a Brainrot',
+                'hero-subtitle': 'The ultimate keyless script for maximum advantage. It\'s free, powerful, and ready to dominate.',
+                'hero-button': 'Learn More',
+                'features-title': 'Core Features',
+                'feature1-title': 'Instant Steal',
+                'feature1-desc': 'Instantly steal brainrots without any delay. Gain the upper hand on your opponents with lightning-fast actions.',
+                'feature2-title': 'Advanced Aimbot',
+                'feature2-desc': 'Precision aimbot to never miss your target. Customizable settings for a personalized experience.',
+                'feature3-title': 'Highest Value ESP',
+                'feature3-desc': 'Easily spot the most valuable brainrots and players on the map with our enhanced ESP.',
+                'feature4-title': 'Pet Finder',
+                'feature4-desc': 'Never lose track of your pets again. Our Pet Finder will always show you their location.',
+                'feature5-title': 'Keyless Access',
+                'feature5-desc': 'No more annoying key systems. Enjoy instant access to all the free features of Chilli Hub.',
+                'feature6-title': 'Free Notifiers',
+                'feature6-desc': 'Get notifications for brainrots generating under 1M/s for free in our Discord server.',
+                'premium-title': 'Premium:',
+                'premium-desc': 'Gain an exclusive edge. Get instant notifications to join servers with brainrots generating over 1 million per second. Secure the biggest gains before anyone else.',
+                'premium-button': 'Get Premium',
+                'cta-title': 'Ready to Spice Things Up?',
+                'cta-desc': 'Join our community on Discord for support, updates, and free brainrot notifiers!',
+                'cta-button': 'Join our Discord',
+            },
+            fr: {
+                'hero-title': 'Libérez votre puissance dans Steal a Brainrot',
+                'hero-subtitle': 'Le script ultime sans clé pour un avantage maximal. C\'est gratuit, puissant et prêt à dominer.',
+                'hero-button': 'En savoir plus',
+                'features-title': 'Fonctionnalités principales',
+                'feature1-title': 'Vol instantané',
+                'feature1-desc': 'Volez instantanément les brainrots sans aucun délai. Prenez le dessus sur vos adversaires avec des actions ultra-rapides.',
+                'feature2-title': 'Aimbot avancé',
+                'feature2-desc': 'Aimbot de précision pour ne jamais manquer votre cible. Paramètres personnalisables pour une expérience sur mesure.',
+                'feature3-title': 'ESP de valeur supérieure',
+                'feature3-desc': 'Repérez facilement les brainrots et les joueurs les plus précieux sur la carte avec notre ESP amélioré.',
+                'feature4-title': 'Chercheur de familiers',
+                'feature4-desc': 'Ne perdez plus jamais la trace de vos familiers. Notre chercheur de familiers vous montrera toujours leur emplacement.',
+                'feature5-title': 'Accès sans clé',
+                'feature5-desc': 'Fini les systèmes de clés ennuyeux. Profitez d\'un accès instantané à toutes les fonctionnalités gratuites de Chilli Hub.',
+                'feature6-title': 'Notificateurs gratuits',
+                'feature6-desc': 'Recevez gratuitement des notifications pour les brainrots générant moins de 1M/s sur notre serveur Discord.',
+                'premium-title': 'Premium :',
+                'premium-desc': 'Obtenez un avantage exclusif. Recevez des notifications instantanées pour rejoindre des serveurs avec des brainrots générant plus d\'un million par seconde. Sécurisez les plus gros gains avant tout le monde.',
+                'premium-button': 'Obtenir le Premium',
+                'cta-title': 'Prêt à pimenter les choses ?',
+                'cta-desc': 'Rejoignez notre communauté sur Discord pour du soutien, des mises à jour et des notificateurs de brainrot gratuits !',
+                'cta-button': 'Rejoindre notre Discord',
+            },
+            vi: {
+                'hero-title': 'Giải phóng sức mạnh của bạn trong Steal a Brainrot',
+                'hero-subtitle': 'Tập lệnh không cần chìa khóa tối ưu để có lợi thế tối đa. Miễn phí, mạnh mẽ và sẵn sàng thống trị.',
+                'hero-button': 'Tìm hiểu thêm',
+                'features-title': 'Tính năng cốt lõi',
+                'feature1-title': 'Trộm tức thì',
+                'feature1-desc': 'Trộm brainrot ngay lập tức mà không có bất kỳ sự chậm trễ nào. Giành ưu thế trước đối thủ bằng những hành động nhanh như chớp.',
+                'feature2-title': 'Aimbot nâng cao',
+                'feature2-desc': 'Aimbot chính xác để không bao giờ bắn trượt mục tiêu. Cài đặt có thể tùy chỉnh để có trải nghiệm cá nhân hóa.',
+                'feature3-title': 'ESP giá trị cao nhất',
+                'feature3-desc': 'Dễ dàng phát hiện các brainrot và người chơi có giá trị nhất trên bản đồ với ESP nâng cao của chúng tôi.',
+                'feature4-title': 'Công cụ tìm thú cưng',
+                'feature4-desc': 'Không bao giờ mất dấu thú cưng của bạn nữa. Công cụ tìm thú cưng của chúng tôi sẽ luôn cho bạn biết vị trí của chúng.',
+                'feature5-title': 'Truy cập không cần chìa khóa',
+                'feature5-desc': 'Không còn hệ thống khóa phiền phức nữa. Tận hưởng quyền truy cập tức thì vào tất cả các tính năng miễn phí của Chilli Hub.',
+                'feature6-title': 'Thông báo miễn phí',
+                'feature6-desc': 'Nhận thông báo miễn phí về các brainrot tạo ra dưới 1 triệu/giây trong máy chủ Discord của chúng tôi.',
+                'premium-title': 'Cao cấp:',
+                'premium-desc': 'Giành lợi thế độc quyền. Nhận thông báo tức thì để tham gia các máy chủ có brainrot tạo ra hơn 1 triệu mỗi giây. Đảm bảo lợi nhuận lớn nhất trước bất kỳ ai khác.',
+                'premium-button': 'Nhận Premium',
+                'cta-title': 'Sẵn sàng để làm nóng mọi thứ?',
+                'cta-desc': 'Tham gia cộng đồng của chúng tôi trên Discord để được hỗ trợ, cập nhật và nhận thông báo brainrot miễn phí!',
+                'cta-button': 'Tham gia Discord của chúng tôi',
+            },
+            de: {
+                'hero-title': 'Entfessle deine Kraft in Steal a Brainrot',
+                'hero-subtitle': 'Das ultimative schlüssellose Skript für maximalen Vorteil. Es ist kostenlos, leistungsstark und bereit zu dominieren.',
+                'hero-button': 'Mehr erfahren',
+                'features-title': 'Kernfunktionen',
+                'feature1-title': 'Sofortiger Diebstahl',
+                'feature1-desc': 'Stehlen Sie Brainrots sofort und ohne Verzögerung. Verschaffen Sie sich mit blitzschnellen Aktionen einen Vorteil gegenüber Ihren Gegnern.',
+                'feature2-title': 'Fortgeschrittener Aimbot',
+                'feature2-desc': 'Präzisions-Aimbot, um Ihr Ziel nie zu verfehlen. Anpassbare Einstellungen für ein personalisiertes Erlebnis.',
+                'feature3-title': 'Höchster Wert ESP',
+                'feature3-desc': 'Erkennen Sie mit unserem verbesserten ESP ganz einfach die wertvollsten Brainrots und Spieler auf der Karte.',
+                'feature4-title': 'Haustier-Finder',
+                'feature4-desc': 'Verlieren Sie nie wieder Ihre Haustiere aus den Augen. Unser Haustier-Finder zeigt Ihnen immer ihren Standort an.',
+                'feature5-title': 'Schlüsselloser Zugang',
+                'feature5-desc': 'Keine lästigen Schlüsselsysteme mehr. Genießen Sie sofortigen Zugriff auf alle kostenlosen Funktionen von Chilli Hub.',
+                'feature6-title': 'Kostenlose Benachrichtigungen',
+                'feature6-desc': 'Erhalten Sie kostenlos Benachrichtigungen für Brainrots, die unter 1 Mio./s generieren, auf unserem Discord-Server.',
+                'premium-title': 'Premium:',
+                'premium-desc': 'Sichern Sie sich einen exklusiven Vorteil. Erhalten Sie sofortige Benachrichtigungen, um Servern mit Brainrots beizutreten, die über 1 Million pro Sekunde generieren. Sichern Sie sich die größten Gewinne vor allen anderen.',
+                'premium-button': 'Premium holen',
+                'cta-title': 'Bereit, die Dinge aufzuheizen?',
+                'cta-desc': 'Treten Sie unserer Community auf Discord bei, um Unterstützung, Updates und kostenlose Brainrot-Benachrichtigungen zu erhalten!',
+                'cta-button': 'Tritt unserem Discord bei',
+            },
+            pt: {
+                'hero-title': 'Liberte seu Poder em Steal a Brainrot',
+                'hero-subtitle': 'O script definitivo sem chave para vantagem máxima. É grátis, poderoso e pronto para dominar.',
+                'hero-button': 'Saiba Mais',
+                'features-title': 'Recursos Principais',
+                'feature1-title': 'Roubo Instantâneo',
+                'feature1-desc': 'Roube brainrots instantaneamente sem qualquer atraso. Ganhe vantagem sobre seus oponentes com ações ultrarrápidas.',
+                'feature2-title': 'Aimbot Avançado',
+                'feature2-desc': 'Aimbot de precisão para nunca errar seu alvo. Configurações personalizáveis para uma experiência personalizada.',
+                'feature3-title': 'ESP de Valor Mais Alto',
+                'feature3-desc': 'Localize facilmente os brainrots e jogadores mais valiosos no mapa com nosso ESP aprimorado.',
+                'feature4-title': 'Localizador de Pets',
+                'feature4-desc': 'Nunca mais perca seus pets de vista. Nosso Localizador de Pets sempre mostrará a localização deles.',
+                'feature5-title': 'Acesso sem Chave',
+                'feature5-desc': 'Chega de sistemas de chave irritantes. Desfrute de acesso instantâneo a todos os recursos gratuitos do Chilli Hub.',
+                'feature6-title': 'Notificadores Gratuitos',
+                'feature6-desc': 'Receba notificações gratuitas de brainrots que geram menos de 1M/s em nosso servidor do Discord.',
+                'premium-title': 'Premium:',
+                'premium-desc': 'Obtenha uma vantagem exclusiva. Receba notificações instantâneas para entrar em servidores com brainrots gerando mais de 1 milhão por segundo. Garanta os maiores ganhos antes de todo mundo.',
+                'premium-button': 'Obter Premium',
+                'cta-title': 'Pronto para Apimentar as Coisas?',
+                'cta-desc': 'Junte-se à nossa comunidade no Discord para suporte, atualizações e notificadores de brainrot gratuitos!',
+                'cta-button': 'Junte-se ao nosso Discord',
+            },
+        };
+        function setLanguage(lang) {
+            document.querySelectorAll('[data-translate]').forEach(el => {
+                const key = el.getAttribute('data-translate');
+                if (translations[lang] && translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+            document.documentElement.lang = lang;
+            localStorage.setItem('language', lang);
+        }
+        langMenu.addEventListener('click', (e) => {
+            if (e.target.tagName === 'A') {
+                const lang = e.target.getAttribute('data-lang');
+                setLanguage(lang);
+                langMenu.classList.add('hidden');
+            }
+        });
+        // Apply saved language or default to english
+        const savedLang = localStorage.getItem('language') || 'en';
+        setLanguage(savedLang);
+    </script>
+
+</body></html>
